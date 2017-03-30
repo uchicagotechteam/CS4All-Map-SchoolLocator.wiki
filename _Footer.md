@@ -1,1 +1,1 @@
-_[TechTeam 2017](http://uchicagotechteam.com/)_
+Spring 2017 | [TechTeam](http://uchicagotechteam.com/) | [Institute of Politics](https://politics.uchicago.edu/) | [The University of Chicago](https://uchicago.edu) 
