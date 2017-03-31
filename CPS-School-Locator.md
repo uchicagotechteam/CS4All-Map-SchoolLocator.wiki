@@ -1,6 +1,3 @@
-CPS School Locator
-======
-
 Valid for School Year: 2016-17
 
 ---
