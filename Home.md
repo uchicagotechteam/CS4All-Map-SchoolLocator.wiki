@@ -9,7 +9,7 @@ CS4All School Locator Map
   i. **School type**: grade level, level rating, network  
   ii. **School size**  
   iii. **Current CS course offerings**: Exploring CS, AP CSP/CS A  
-  iv. **Number of students** 
+  iv. **Number of students**   
   v. **Special programs/pilots**: Apple Everyone Can Code / Swift Playgrounds, ECS robot loaner program  
   vi. **Local resources**: universities, community tech centers (Blue 1647, Englewood Blue, 1871, etc.), libraries  
 2. For each school, display  
