@@ -12,10 +12,18 @@
 7. Submit a pull request "to propose and collaborate on changes to a repository. These changes are proposed in a branch, which ensures that the `master` branch only contains finished and approved work." Do so by following [these directions](https://help.github.com/articles/creating-a-pull-request/#creating-the-pull-request).
 
 ## Project Board
+* Organized into To Do, In Progress, and Done.
+* Can create notes, issues or pull requests
+* Cards can be moved from section to section
+* Hopefully will help us stay organized!
+
+# Fusion Tables
+* [Derek Eder's Searchable Map Template](http://derekeder.com/searchable_map_template/)
+    * [GitHub Repository](https://github.com/derekeder/FusionTable-Map-Template)
 
 _More coming soon..._
 
-# Resources
+# More Resources
 Some more resources in case you're like me and forget everything five minutes after learning it unless you use it constantly.
 * [Branching on GitHub](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 * [Pull Requests on GitHub](https://help.github.com/articles/creating-a-pull-request/)
