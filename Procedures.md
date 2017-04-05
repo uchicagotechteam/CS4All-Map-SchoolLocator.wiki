@@ -28,3 +28,8 @@ Some more resources in case you're like me and forget everything five minutes af
 * [Branching on GitHub](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging)
 * [Pull Requests on GitHub](https://help.github.com/articles/creating-a-pull-request/)
 * [Project Boards](https://help.github.com/articles/tracking-the-progress-of-your-work-with-project-boards/)
+
+## Debugging
+* Run a Python simple server to see local changes to code  
+  `python -m SimpleHTTPServer <port number>`
+* Use the Inspect tool in Chrome to see errors
