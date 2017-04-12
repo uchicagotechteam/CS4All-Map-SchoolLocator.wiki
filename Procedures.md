@@ -18,8 +18,11 @@
 * Hopefully will help us stay organized!
 
 # Fusion Tables
+* [Fusion Tables Home](https://support.google.com/fusiontables/answer/2571232)
 * [Derek Eder's Searchable Map Template](http://derekeder.com/searchable_map_template/)
     * [GitHub Repository](https://github.com/derekeder/FusionTable-Map-Template)
+    * [Fusion Table Resources](https://github.com/derekeder/FusionTable-Map-Template#resources)
+    * [Custom Filters & Views](https://github.com/derekeder/FusionTable-Map-Template#custom-filters-and-views)
 
 _More coming soon..._
 
