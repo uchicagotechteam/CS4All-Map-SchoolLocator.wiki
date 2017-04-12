@@ -22,7 +22,8 @@ CS4All School Locator Map
 3. Ability to export a contact list based on a map display 
 
 
-
+## Fusion Tables
+Course enrollment - https://fusiontables.google.com/data?docid=1xCAmR2vmQnv96t_vtaGxisEd7hhQwC4BQTKvSIAP#rows:id=1
 
 
 
