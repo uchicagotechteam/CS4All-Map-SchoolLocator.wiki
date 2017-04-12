@@ -23,7 +23,7 @@ CS4All School Locator Map
 
 
 ## Fusion Tables
-Course enrollment - https://fusiontables.google.com/data?docid=1xCAmR2vmQnv96t_vtaGxisEd7hhQwC4BQTKvSIAP#rows:id=1
+Course enrollment - https://fusiontables.google.com/data?docid=1xCAmR2vmQnv96t_vtaGxisEd7hhQwC4BQTKvSIAP
 
 Demographics - https://fusiontables.google.com/data?docid=11RxbeD369BYwHggDQ855fcLWZovEMUG_saav_R2n
 
